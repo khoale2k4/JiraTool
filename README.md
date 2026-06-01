@@ -55,9 +55,9 @@ SECRET_KEY=your-django-secret-key-here
 DEBUG=True
 
 # Lưu ý: 
-# Hệ thống hiện tại lưu trữ Username/Password của Jira theo từng cá nhân
-# trong Database (Model UserProfile) để người dùng tự nhập.
-# Do đó chưa cần đưa Jira Token cứng vào .env trừ phi bạn muốn đổi kiến trúc.
+# Hệ thống hiện tại yêu cầu từng User tự nhập Jira Username và Password
+# của cá nhân họ vào cơ sở dữ liệu (Model UserProfile).
+# Do đó không cần thiết lập tài khoản hay password Jira chung ở file .env này.
 ```
 
 ### 5. Khởi tạo Database & Admin
