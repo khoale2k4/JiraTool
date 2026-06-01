@@ -55,8 +55,8 @@ SECRET_KEY=your-django-secret-key-here
 DEBUG=True
 
 # Lưu ý: 
-# Hệ thống hiện tại yêu cầu từng User tự nhập Jira Username và Password
-# của cá nhân họ vào cơ sở dữ liệu (Model UserProfile).
+# Hệ thống hiện tại yêu cầu từng User nhập Jira Password trực tiếp trên giao diện trình duyệt.
+# Password được lưu an toàn tại LocalStorage, KHÔNG lưu vào cơ sở dữ liệu.
 # Do đó không cần thiết lập tài khoản hay password Jira chung ở file .env này.
 ```
 
@@ -86,7 +86,7 @@ Lần đầu chạy ứng dụng, bạn cần chuẩn bị dữ liệu gốc th�
 3. Tạo cấu hình truy vấn JQL trong **JiraQueryConfig** để lọc các vé cần lấy.
 4. Tạo **TypeOfWork** (Loại công việc, ví dụ: Coding, Fix Bug, Meeting).
 5. Tạo **Comment Template** và liên kết với *TypeOfWork* tương ứng.
-6. Tạo **UserProfile** cho User của bạn, nhập đầy đủ `jira_username` và `jira_password`. Liên kết UserProfile với Product.
+6. Tạo **UserProfile** cho User của bạn, nhập `jira_username`. Liên kết UserProfile với Product. Mật khẩu (`jira_password`) sẽ được User tự động điền trên giao diện trang chủ.
 7. Trở lại trang chủ `http://127.0.0.1:8000` để bắt đầu log work trên Dashboard!
 
 ---
